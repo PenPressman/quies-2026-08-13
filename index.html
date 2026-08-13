@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Pocket Zen Garden</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="garden" aria-label="Zen sand garden. Drag to rake, place stones."></canvas>
+
+  <div id="toolbar" role="toolbar" aria-label="Garden tools">
+    <button id="tool-rake" class="tool active" data-mode="rake" title="Rake the sand">🪮 Rake</button>
+    <button id="tool-stone" class="tool" data-mode="stone" title="Place a stone">🪨 Stone</button>
+    <button id="tool-clear" class="tool" title="Smooth the sand">🌬️ Smooth</button>
+  </div>
+
+  <p id="hint">Drag to rake ripples. Add a stone and rake around it.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
